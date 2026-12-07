@@ -8,7 +8,7 @@ export default function AnsattList() {
     const [error, setError] = useState(null);
 
     useEffect(() => {
-        // Henter alle ansatte fra API
+        // Henter alle ansatte fra APIen
         const fetchAnsatte = async () => {
             try {
                 const data = await hentAnsatte();
@@ -23,11 +23,11 @@ export default function AnsattList() {
         fetchAnsatte();
     }, []);
 
-    if (loading) {
+    if (loading) { // Viser en lastemelding mens data hentes
         return <p>Henter ansatte...</p>;
     }
 
-    if (error) {
+    if (error) { // Viser en feilmelding hvis noe går galt
         return <p>Error: {error.message}</p>;
     }
 

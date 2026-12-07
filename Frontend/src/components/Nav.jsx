@@ -6,7 +6,7 @@ import "../css/ForsideHoved.css"
 export default function Nav() {
     const [open, setOpen] = useState(false)
     return (
-
+        // Navigasjonsmeny som leder til forskjellige sider
         <>
             <button onClick={() => setOpen(!open)} className='dropdown-trigger'>
                 <img src="./public/menu.png" alt='Meny' className='menu-icon' />

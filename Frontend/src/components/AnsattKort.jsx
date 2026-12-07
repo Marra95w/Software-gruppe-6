@@ -1,6 +1,7 @@
 export default function AnsattKort({ ansatt }) {
     return (
-        //Et ansattkort
+        //Et ansattkort med informasjon om en ansatt
+
         <article >
 
             <img className="employee-image" src="../src/assets/bilde/person.svg" alt="Person" />

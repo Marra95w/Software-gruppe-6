@@ -2,21 +2,21 @@ import { Link } from "react-router-dom";
 import "../css/Course.css"
 import { useState } from "react";
 
-export default function Registration({ kurs }) {
+export default function Registration({ kurs }) { // Registreringskomponent for kurs
     const [showLogin, setShowlogin] = useState(false)
     return (
         <article className="course-container">
             <fieldset className="medlem-ikke-medlem">
                 <legend><img src="../src/assets/bilde/price-tag.svg" alt="prislapp" />Velg pris</legend>
                 <label>
-                    <input type="radio" name="pris" value="medlem" onChange={() => setShowlogin(true)}/>
+                    <input type="radio" name="pris" value="medlem" onChange={() => setShowlogin(true)} />
                     Pris for medlemmer: {kurs.prisMedlem} kr
                 </label>
                 {showLogin && (
                     <Link className="login-link" to={"/Login"}>Logg inn som medlem</Link>
                 )}
                 <label>
-                    <input type="radio" name="pris" value="ikke-medlem" onChange={() => setShowlogin(false)}/>
+                    <input type="radio" name="pris" value="ikke-medlem" onChange={() => setShowlogin(false)} />
                     Vanlig pris: {kurs.prisIkkeMedlem} kr
                 </label>
             </fieldset>
@@ -59,7 +59,7 @@ export default function Registration({ kurs }) {
                                 required
                             />
                         </span>
-                        
+
                     </fieldset>
                 </form>
             </section>
